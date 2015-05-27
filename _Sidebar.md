@@ -1,8 +1,8 @@
 # eclipse & 站務
 * [首頁][home]
-* [Android Market][techdocs]
-* [使用者必閱][usermanual]
+* [Android Market][Android Market]
+* [管理 SDK][管理 SDK]
 
 [home]: https://github.com/cmyes/repo/wiki
-[techdocs]: https://github.com/cmyes/repo/wiki/Android-Market/Technical-documentation
-[usermanual]: https://github.com/cmyes/repo/wiki/User-manual
+[Android Market]: https://github.com/cmyes/repo/wiki/Android-Market
+[管理 SDK]: https://github.com/cmyes/repo/wiki/Management-SDK
