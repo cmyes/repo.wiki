@@ -1,7 +1,7 @@
 # My menu
 * [首頁][home]
 * [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [使用者必閱][usermanual]
 
 [home]: https://github.com/cmyes/repo/wiki
 [techdocs]: https://github.com/cmyes/repo/wiki/Technical-documentation
