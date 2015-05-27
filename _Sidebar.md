@@ -1,5 +1,5 @@
 # My menu
-* [Home][home]
+* [首頁][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
