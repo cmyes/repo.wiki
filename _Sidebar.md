@@ -1,6 +1,6 @@
-# My menu
+# eclipse & 站務
 * [首頁][home]
-* [Technical documentation][techdocs]
+* [eclipse documentation][techdocs]
 * [使用者必閱][usermanual]
 
 [home]: https://github.com/cmyes/repo/wiki
