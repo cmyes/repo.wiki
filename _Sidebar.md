@@ -5,5 +5,5 @@
 * [安裝 Android 開發工具][安裝 Android 開發工具]
 [home]: https://github.com/cmyes/repo/wiki
 [Android Market]: https://github.com/cmyes/repo/wiki/Android-Market
-[管理 SDK]: https://github.com/cmyes/repo/wiki/Management-SDK
 [安裝 Android 開發工具]: https://github.com/cmyes/repo/wiki/Install-Android-Development-Tools
+[管理 SDK]: https://github.com/cmyes/repo/wiki/Management-SDK
