@@ -1,6 +1,6 @@
 ## Hello World - Your First Android Application
 ***
-### ANDROID DEVELOPMENT TUTORIALS AND CODE EXAMPLES
+ANDROID DEVELOPMENT TUTORIALS AND CODE EXAMPLES
 ***
 Following is a step by step guide in creating your first "Hello World" Android application.It was created with the following setup:
 Windows (I happen to be using Windows 7, but any flavor of windows will do)
