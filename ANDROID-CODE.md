@@ -8,3 +8,13 @@ Following is a step by step guide in creating your first "Hello World" Android a
 * Java Platform (JDK 6 Update 18)
 * Android SDK Tools, Revision 4
 Let's get started... 
+
+Create a new Android project (File > New > Android Application)
+
+1. * Set your project properties
+1. * Project Name: Hello World
+1. * Build Target: Select Android 2.1
+1. * Application Name: Hello World
+1. * Package Name: com.android.test
+1. * Create Activity: HelloWorld
+1. * Press "Finish"
